@@ -4,4 +4,4 @@
 这是一个长期目标，从 2019-05-04 开始，由初等数学开始复习，直到串通算法导论为止，一天都不会停下。
 
 ## 目录
-[一次函数](https://github.com/speed-sonic/algorithm/wiki/%E4%B8%80%E6%AC%A1%E5%87%BD%E6%95%B0)
+- [一次函数](https://github.com/speed-sonic/algorithm/wiki/%E4%B8%80%E6%AC%A1%E5%87%BD%E6%95%B0)
