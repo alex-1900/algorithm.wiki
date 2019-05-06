@@ -1,3 +1,4 @@
+## 目录
 **基本初等函数**  
 - [一次函数](https://github.com/speed-sonic/algorithm/wiki/%E4%B8%80%E6%AC%A1%E5%87%BD%E6%95%B0)
 - [二次函数](https://github.com/speed-sonic/algorithm/wiki/%E4%BA%8C%E6%AC%A1%E5%87%BD%E6%95%B0)
