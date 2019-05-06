@@ -6,6 +6,5 @@
 - [指数函数](https://github.com/speed-sonic/algorithm/wiki/%E6%8C%87%E6%95%B0%E5%87%BD%E6%95%B0)
 - [对数函数](https://github.com/speed-sonic/algorithm/wiki/%E5%AF%B9%E6%95%B0%E5%87%BD%E6%95%B0)
 - [幂函数](https://github.com/speed-sonic/algorithm/wiki/%E5%B9%82%E5%87%BD%E6%95%B0)
-- [数列](https://github.com/speed-sonic/algorithm/wiki/%E6%95%B0%E5%88%97)
-
+- [数列](https://github.com/speed-sonic/algorithm/wiki/%E6%95%B0%E5%88%97)  
 **微积分基础**  
