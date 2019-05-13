@@ -10,3 +10,5 @@
 - [数列](https://github.com/speed-sonic/algorithm/wiki/%E6%95%B0%E5%88%97)
 - [导数](https://github.com/speed-sonic/algorithm/wiki/%E5%AF%BC%E6%95%B0)
 - [三次函数](https://github.com/speed-sonic/algorithm/wiki/%E4%B8%89%E6%AC%A1%E5%87%BD%E6%95%B0)
+- [映射](https://github.com/speed-sonic/algorithm/wiki/%E6%98%A0%E5%B0%84)
+- [函数](https://github.com/speed-sonic/algorithm/wiki/%E5%87%BD%E6%95%B0)
